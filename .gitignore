@@ -1,0 +1,6 @@
+# Ignore build and temp files
+/target/
+*.log
+*.tmp
+*.bak
+
